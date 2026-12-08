@@ -136,4 +136,4 @@ Logique portée en JavaScript depuis
 [devialet](https://github.com/fwestenberg/devialet) de fwestenberg (licence
 MIT), la bibliothèque de l'intégration Devialet de Home Assistant.
 
-Devialet and Phantom et leurs logos sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec leur titulaire ni approuvée par leur titulaire.
+Devialet et Phantom et leurs logos sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec leur titulaire ni approuvée par leur titulaire.
