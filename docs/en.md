@@ -121,6 +121,6 @@ limit (64 KB), and only the expected fields are kept.
 
 Logic ported to JavaScript from
 [devialet](https://github.com/fwestenberg/devialet) by fwestenberg (MIT
-license), the library behind the Home Assistant Devialet integration. Devialet
-and Phantom are trademarks of Devialet, used only to name the compatible
-products.
+license), the library behind the Home Assistant Devialet integration.
+
+Devialet and Phantom and their logos are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by their respective owner.

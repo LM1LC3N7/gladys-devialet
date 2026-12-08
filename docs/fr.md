@@ -134,6 +134,6 @@ attendus sont gardés.
 
 Logique portée en JavaScript depuis
 [devialet](https://github.com/fwestenberg/devialet) de fwestenberg (licence
-MIT), la bibliothèque de l'intégration Devialet de Home Assistant. Devialet et
-Phantom sont des marques de Devialet, citées seulement pour nommer les
-produits compatibles.
+MIT), la bibliothèque de l'intégration Devialet de Home Assistant.
+
+Devialet and Phantom et leurs logos sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec leur titulaire ni approuvée par leur titulaire.

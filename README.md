@@ -75,9 +75,6 @@ handlers against the SDK's fake Gladys.
   and [LM1LC3N7/gladys-denon-avr](https://github.com/LM1LC3N7/gladys-denon-avr)
   (same author, Apache-2.0).
 
-Devialet and Phantom are trademarks of Devialet, used here only to name the
-compatible products.
-
 ## Releasing
 
 **Actions → Release → Run workflow** (patch / minor / major): bumps the
@@ -89,3 +86,5 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 
 Apache-2.0, see [LICENSE](LICENSE). Third-party notices (devialet, MIT):
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+Devialet and Phantom and their logos are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by their respective owner.

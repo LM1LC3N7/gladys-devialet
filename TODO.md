@@ -167,6 +167,7 @@ up to date at the end of every milestone.
 - Unprintable characters are given as code point ranges (C0, DEL, C1,
   U+061C, U+200E-U+200F, U+2028-U+202E, U+2066-U+2069), not as a regular
   expression of invisible characters.
+- 2026-12-08 — Logo: not found; https://www.devialet.com/ (all locales and legal pages) answers HTTP 403 to every request, so no logo, no terms and no holder could be read; the older mention naming Devialet as holder (not read on the site) is replaced by 'their respective owner'.
 
 ## Next patch
 
